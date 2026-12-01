@@ -1,8 +1,8 @@
 # Sunpetal Acres
 
-![Best Gardening Game](https://make.fun/badge/best-gardening-game-20261201-2200.svg)
-![Rank](https://make.fun/badge/best-gardening-game-20261201-2200/claracare101-prog/sunpetal-acres/rank.svg)
-![Reward](https://make.fun/badge/best-gardening-game-20261201-2200/claracare101-prog/sunpetal-acres/reward.svg)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/claracare101-prog/sunpetal-acres/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/claracare101-prog/sunpetal-acres/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A tiny gardening game: till 24 beds, plant six crops on different schedules,
 keep them watered, and harvest when they glow gold — through four seasons,
