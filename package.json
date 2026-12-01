@@ -1,0 +1,1 @@
+{"description":"Sunpetal Acres — a tiny gardening game for the make.fun best-gardening-game bounty","license":"MIT","name":"sunpetal-acres","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts","test":"node tests/smoke.mjs"},"type":"module","version":"1.0.0"}
